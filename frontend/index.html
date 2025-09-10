@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List ✅</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>To Do List ✅</h1>
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Add a new task...">
+      <button onclick="addTask()">Add Task</button>
+    </div>
+    <div class="buttons">
+      <button onclick="openPopup()">Auto Generate</button>
+      <button onclick="showSummary()">Summary</button>
+    </div>
+    <ul id="taskList"></ul>
+
+    <div class="summary" id="summary"></div>
+  </div>
+
+  <!-- Popup for AI Suggestions -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <h2>AI Suggestions</h2>
+      <ul id="aiSuggestions"></ul>
+      <button class="close-btn" onclick="closePopup()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
